@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pseudo Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 30px; background: #f8fafc; max-width: 700px; margin: auto; }
+    a { color: #2563eb; text-decoration: none; margin-right: 12px; }
+    a:hover { color: crimson; text-decoration: underline; }       /* pseudo-class: hover  */
+    a:active { color: #7c3aed; }                                  /* pseudo-class: active */
+    button { padding: 10px 18px; border: 0; border-radius: 6px; background: #2563eb; color: #fff;
+             cursor: pointer; }
+    button:hover { background: #1e40af; }
+    button:focus { outline: 3px solid orange; }                   /* pseudo-class: focus  */
+    h1::before { content: "★ "; color: orange; }                  /* pseudo-element       */
+    .notice::after { content: " ✓"; color: green; font-weight: bold; }
+    .notice::first-letter { font-size: 1.6em; color: #1e3a8a; }
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { background: #e0f2fe; }
+    li:last-child { color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <h1>Campus Updates</h1>
+  <p class="notice">Registration is open</p>
+  <ul>
+    <li>Web Technology</li><li>Programming</li><li>Mathematics</li><li>Physics</li>
+  </ul>
+  <a href="#more">Read more</a>
+  <button>Continue</button>
+</body>
+</html>

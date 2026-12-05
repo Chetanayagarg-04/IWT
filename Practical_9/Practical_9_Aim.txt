@@ -1,0 +1,21 @@
+PRACTICAL 9
+============================================================
+Subject : Introduction to Web Technologies (26CSE0106)
+Student : Chetanaya Garg | Roll No. 2610991069 | Group G10 B
+Course  : B.E. (CSE), Sem 1, Chitkara University, Punjab
+Faculty : Abhishekh Khanna
+
+AIM
+---
+To design a simple student portal with navigation, content sections, buttons, a form and feedback messages.
+
+PROBLEM STATEMENT
+-----------------
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate
+
+DETAILS
+-------
+Files       : index.html
+Tools       : Visual Studio Code, Google Chrome (Developer Tools - F12)
+How to run  : Open index.html in a web browser.
+Output      : Screenshot is included in the PDF practical file in the root folder.
